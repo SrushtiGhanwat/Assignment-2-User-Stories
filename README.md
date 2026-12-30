@@ -2,6 +2,7 @@
 ## Digital Visitor Management System – User Stories
 US-01: Visitor Registration
 -Given: The visitor is on the registration page.
+
 -When: The visitor enters their name, mobile number, and email address and submits the registration form.
 -Then: The system validates the entered details, successfully registers the visitor, and generates a unique visitor ID.
 
