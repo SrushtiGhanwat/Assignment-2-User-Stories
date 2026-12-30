@@ -2,7 +2,6 @@
 ## Digital Visitor Management System – User Stories
 US-01: Visitor Registration
 -Given: The visitor is on the registration page.
-
 -When: The visitor enters their name, mobile number, and email address and submits the registration form.
 -Then: The system validates the entered details, successfully registers the visitor, and generates a unique visitor ID.
 
@@ -44,7 +43,8 @@ US-08: Visitor Reports
 US-09: Identity Verification
 -Given: A visitor has submitted their identity document for verification.
 -When: The security guard verifies the identity document and updates the verification status.
--Then: The system updates the verification status and restricts entry to visitors whose identities are invalid or unauthorized.
+-Then: The system updates the verification status and restricts entry to visitors whose identities are invalid or
+unauthorized.
 
 US-10: Emergency Visitor Tracking
 -Given: An emergency situation has been declared and visitors are currently inside the organization.
