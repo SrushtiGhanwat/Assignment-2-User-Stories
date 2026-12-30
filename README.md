@@ -3,9 +3,7 @@
 1. US-01: Visitor Registration
 
 Given: The visitor is on the registration page.
-
 When: The visitor enters their name, mobile number, and email.
-
 Then: The system validates the details and generates a unique visitor ID.
 
 2. US-02: Visitor Pre-Registration
